@@ -31,5 +31,5 @@ A complete user registration and login API built with ASP.NET Core Web API, feat
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/Sazu-Mia/JWTAuthApi.git
+cd JWTAuthApi
